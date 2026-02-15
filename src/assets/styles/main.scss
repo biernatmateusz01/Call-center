@@ -1,0 +1,114 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  background: $bg-body;
+  color: $text-primary;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+// Container
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: $spacing-lg $spacing-md;
+
+  @media (max-width: 640px) {
+    padding: $spacing-md $spacing-sm;
+  }
+}
+
+// Typography
+h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: $spacing-lg;
+  color: $text-primary;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: $spacing-md;
+}
+
+// States
+.loading,
+.empty,
+.not-found {
+  padding: $spacing-xl;
+  text-align: center;
+  color: $text-secondary;
+  font-size: 1.125rem;
+}
+
+.loading {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.empty,
+.not-found {
+  background-color: $bg-card;
+  border: 1px solid $border;
+  border-radius: $border-radius;
+  margin-top: $spacing-lg;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+// Selects
+select {
+  padding: $spacing-sm $spacing-md;
+  border: 1px solid $border;
+  border-radius: $border-radius;
+  background: white;
+  font-size: 1rem;
+  color: $text-primary;
+
+  &:focus {
+    outline: none;
+    border-color: $accent;
+    box-shadow: 0 0 0 3px rgba($accent, 0.2);
+  }
+}
+
+@media (max-width: 768px) {
+  .ticket-list {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+
+  .ticket-card {
+    grid-template-columns: 1fr !important;
+    gap: $spacing-sm !important;
+
+    .ticket-id,
+    .ticket-customer,
+    .ticket-subject,
+    .ticket-status,
+    .ticket-priority {
+      grid-column: 1;
+    }
+  }
+}

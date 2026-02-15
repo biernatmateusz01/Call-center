@@ -1,0 +1,31 @@
+// Colors
+$color-new: #3b82f6;
+$color-in-progress: #f59e0b;
+$color-closed: #10b981;
+$priority-high: #ef4444;
+$priority-medium: #f97316;
+$priority-low: #6b7280;
+$bg-body: #f8fafc;
+$bg-card: #ffffff;
+$border: #e2e8f0;
+$text-primary: #0f172a;
+$text-secondary: #475569;
+$text-muted: #64748b;
+
+$accent: #6366f1;
+
+// Spacing
+$spacing-xxs: 0.25rem;
+$spacing-xs: 0.5rem;
+$spacing-sm: 0.75rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2rem;
+$spacing-2xl: 3rem;
+
+// Others
+$border-radius: 0.5rem;
+$shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+  0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$transition: all 0.15s ease;

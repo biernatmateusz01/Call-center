@@ -1,0 +1,33 @@
+@mixin status-badge($color) {
+  background-color: rgba($color, 0.12);
+  color: $color;
+  border: 1px solid rgba($color, 0.3);
+}
+
+// @mixin flex-center {
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+// }
+
+// @mixin card {
+//   background: $bg-card;
+//   border: 1px solid $border;
+//   border-radius: $border-radius;
+//   box-shadow: $shadow-sm;
+//   transition: $transition;
+
+//   &:hover {
+//     box-shadow: $shadow-md;
+//     transform: translateY(-1px);
+//   }
+// }
+
+// @mixin button-base {
+//   padding: $spacing-sm $spacing-lg;
+//   border-radius: $border-radius;
+//   font-weight: 500;
+//   cursor: pointer;
+//   transition: $transition;
+//   border: none;
+// }
