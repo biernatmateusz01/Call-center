@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { onMounted } from "vue";
-import { useTicketsStore } from "../stores/tickets";
+import { useTicketsStore } from "@/stores/tickets";
 import { useRouter } from "vue-router";
-import { FILTER_STATUS_OPTIONS } from "../constants/statuses";
-import BaseSelect from "../components/BaseSelect/index.vue";
-import StatusBadge from "../components/StatusBadge.vue";
-import PriorityBadge from "../components/PriorityBadge.vue";
+import { FILTER_STATUS_OPTIONS } from "@/constants/statuses";
+import BaseSelect from "@/components/BaseSelect/index.vue";
+import StatusBadge from "@/components/StatusBadge.vue";
+import PriorityBadge from "@/components/PriorityBadge.vue";
 const store = useTicketsStore();
 const router = useRouter();
 

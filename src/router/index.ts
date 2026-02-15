@@ -8,12 +8,12 @@ const routes = [
   {
     path: "/",
     name: "tickets",
-    component: () => import("../views/TicketsView.vue"),
+    component: () => import("@/views/TicketsView.vue"),
   },
   {
     path: "/ticket/:id",
     name: "ticket",
-    component: () => import("../views/TicketView.vue"),
+    component: () => import("@/views/TicketView.vue"),
     props: (route: RouteLocationNormalized) => ({
       id: Number(route.params.id),
     }),

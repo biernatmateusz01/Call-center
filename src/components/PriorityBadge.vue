@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import type { Ticket } from "../types/ticket";
+import type { Ticket } from "@/types/ticket";
 
 const props = defineProps({
   priority: {

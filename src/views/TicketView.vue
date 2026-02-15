@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { computed, ref, watch, onMounted } from "vue";
 import { useRoute } from "vue-router";
-import { useTicketsStore } from "../stores/tickets";
-import type { Ticket } from "../types/ticket";
-import BaseSelect from "../components/BaseSelect/index.vue";
+import { useTicketsStore } from "@/stores/tickets";
+import type { Ticket } from "@/types/ticket";
+import BaseSelect from "@/components/BaseSelect/index.vue";
 
 const route = useRoute();
 const store = useTicketsStore();
